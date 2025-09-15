@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Event Page</title>
+</head>
+<body>
+    <nav class="navbar">
+        <h1>College Fest Page</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#register" target="_blank">Register</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <div class="block">
+        <img src="https://dgu.ac/thumb/1400x560/images/header-images/life-at-dgu/college-fest/4.jpg" alt="College Fest" style="width:100%;height:auto;">
+        <h2>Welcome to the College Fest!</h2>
+        <p>A great welcome for a college fest includes acknowledging everyone present, expressing excitement for the event,briefly stating its purpose,and thanking the key individuals and organisations. </p>
+        <p>We are thrilled to have you all here to celebrate our annual college fest, a time for fun, creativity, and community spirit. This event is designed to showcase the talents and passions of our students, faculty, and staff through a variety of activities, performances, and competitions.</p>
+        <p>We would like to extend our heartfelt thanks to the organizing committee, volunteers, sponsors, and everyone who has contributed to making this event possible. Your dedication and hard work are truly appreciated.</p>
+        <p>Let's make this fest a memorable experience for everyone involved. Enjoy the festivities, participate wholeheartedly, and most importantly, have fun!</p>
+       
+        </div>
+    </section>
+    <section id="about">
+        <div class="block">
+        <h2>About the Events</h2>
+        <p>This college fest is an annual event that brings together students, faculty, and staff to celebrate our vibrant campus community. It features a variety of activities, performances, and competitions that showcase the talents and creativity of our students.</p>
+         <ul>
+            <h3>Event Schedule:</h3>
+            <p>Date: 15-09-2025</p>
+            <li>Treasure Hunt - 1:00 PM to 3:00 PM</li>
+            <li>Annual Day - 4:00 PM to 9:00 PM</li>
+            <li>Musical Night - 9:00 PM to 11:59 PM</li>
+            <p>16-09-2025</p>
+            <li>Valiant - 6:00 pM to 10:00 PM</li>
+        </ul>
+        </div>
+    </section>
+    <section id="events">
+        <div class="block">
+        <h2>Event Highlights</h2>
+        <h3>Valiant</h3>
+        <img src="https://i.ytimg.com/vi/5NDF0ylCC3Y/maxresdefault.jpg" alt="Valiant Event" style="width:100%;height:auto;">
+        <p>Valiant is a thrilling event that tests the courage and determination of participants through a series of challenging tasks and adventures. It encourages teamwork, problem-solving, and resilience.</p>
+        <h3>Treasure Hunt</h3>  
+        <img src="https://cdn.richmondmom.com/wp-content/uploads/2023/08/Best-Treasure-Hunt-Clues-.jpeg" alt="Treasure Hunt Event" style="width:100%;height:auto;">
+        <p>The Treasure Hunt is an exciting activity where teams compete to find hidden clues and treasures scattered across the campus. It promotes collaboration, strategic thinking, and a sense of adventure.</p>
+        <h3>Annual Day</h3>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.YETuJ8HXLegk5G6xVp5btgHaDD?pid=Api&P=0&h=180" alt="Annual Day Event" style="width:100%;height:auto;">
+        <p>Annual Day is a grand celebration that showcases the achievements and talents of our students
+through performances, awards, and speeches. It is a day to honor hard work and dedication.</p>
+        <h3>Musical Night</h3>
+        <img src="https://c0.wallpaperflare.com/preview/285/1009/176/concery-wallpaper-festival-party.jpg" alt="Musical Night Event" style="width:100%;height:auto;">
+        <p>Musical Night is an enchanting evening filled with live music performances by talented students and guest artists. It offers a perfect blend of entertainment and relaxation, creating unforgettable memories for all attendees.</p> 
+        </div>
+    </section>
+    <section id="register">
+        <div class="block">
+        <h2>Register for Events</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="event">Select Event:</label><br>
+            <select id="event" name="event" required>
+                <option value="valiant">Valiant</option>
+                <option value="treasure_hunt">Treasure Hunt</option>
+                <option value="annual_day">Annual Day</option>
+                <option value="musical_night">Musical Night</option>
+            </select><br><br>
+            <button type="submit" onclick="showDetails()">Register</button>
+        </form>
+        </div>
+    </section>
+    <script>
+        function showDetails() {
+            alert("Successfully Registered ✨");
+        }
+    </script>
+    <footer>
+        <p>&copy; 2025 College Fest. All rights reserved. Created by Team Coders</p>
+    </footer>
+
+
+</body>
+</html>
